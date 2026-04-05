@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Win a $2,000 Expedia Gift Card | eMazzanti Technologies</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  /* ====================================================
+     ALL SELECTORS SCOPED TO #emg-wrap TO DEFEAT THEME CSS
+     ALL FONT/COLOR/SIZE RULES USE !important
+  ==================================================== */
+
+  #emg-wrap, #emg-wrap * {
+    box-sizing: border-box !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+  }
+  #emg-wrap *::before, #emg-wrap *::after { box-sizing: border-box !important; }
+
+  #emg-wrap {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #05103a !important;
+    color: #ffffff !important;
+    overflow-x: hidden !important;
+    line-height: 1.5 !important;
+    font-size: 16px !important;
+  }
+
+  /* ── DEADLINE BAR ── */
+  #emg-wrap .deadline-bar {
+    position: relative !important;
+    z-index: 10 !important;
+    background: linear-gradient(90deg, #ff6b4a 0%, #e84393 50%, #ff6b4a 100%) !important;
+    background-size: 200% 100% !important;
+    animation: emg-shimmerBar 4s linear infinite !important;
+    padding: 14px 24px !important;
+    text-align: center !important;
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(11px, 2vw, 13px) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    color: #ffffff !important;
+  }
+  @keyframes emg-shimmerBar { 0% { background-position: 0% 0; } 100% { background-position: 200% 0; } }
+
+  /* ── HERO ── */
+  #emg-wrap .hero {
+    position: relative !important;
+    min-height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    padding: 80px 24px 60px !important;
+    overflow: hidden !important;
+    z-index: 1 !important;
+  }
+  #emg-wrap .hero::before {
+    content: '' !important;
+    position: absolute !important; inset: 0 !important;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,201,177,0.18) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 80% at 80% 60%, rgba(245,197,24,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 70% 70% at 20% 80%, rgba(255,107,74,0.1) 0%, transparent 60%),
+      linear-gradient(160deg, #05103a 0%, #091752 40%, #071230 100%) !important;
+    z-index: -1 !important;
+  }
+  #emg-wrap .hero::after {
+    content: '' !important;
+    position: absolute !important; inset: 0 !important;
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(255,255,255,0.03) 80px),
+      repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(255,255,255,0.03) 80px) !important;
+    z-index: -1 !important;
+  }
+
+  #emg-wrap .badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    background: rgba(245,197,24,0.15) !important;
+    border: 1px solid rgba(245,197,24,0.4) !important;
+    border-radius: 100px !important;
+    padding: 8px 20px !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #ffd95a !important;
+    margin-bottom: 32px !important;
+    animation: emg-fadeSlideDown 0.8s ease both !important;
+  }
+  #emg-wrap .badge-dot {
+    width: 7px !important; height: 7px !important;
+    background: #f5c518 !important;
+    border-radius: 50% !important;
+    animation: emg-pulse 2s ease infinite !important;
+    display: inline-block !important;
+    flex-shrink: 0 !important;
+  }
+  @keyframes emg-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(245,197,24,0.6); }
+    50% { box-shadow: 0 0 0 6px rgba(245,197,24,0); }
+  }
+
+  #emg-wrap .hero-eyebrow {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(11px, 2vw, 14px) !important;
+    letter-spacing: 0.2em !important;
+    text-transform: uppercase !important;
+    color: #00c9b1 !important;
+    margin-bottom: 20px !important;
+    animation: emg-fadeSlideDown 0.8s 0.1s ease both !important;
+  }
+
+  #emg-wrap .hero-title {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(42px, 9vw, 110px) !important;
+    font-weight: 900 !important;
+    line-height: 0.9 !important;
+    letter-spacing: -0.02em !important;
+    margin-bottom: 8px !important;
+    animation: emg-fadeSlideDown 0.8s 0.2s ease both !important;
+  }
+  #emg-wrap .hero-title .amount {
+    display: block !important;
+    background: linear-gradient(135deg, #f5c518 0%, #ffd95a 40%, #ff6b4a 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    filter: drop-shadow(0 0 40px rgba(245,197,24,0.35)) !important;
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: inherit !important;
+    font-weight: 900 !important;
+  }
+  #emg-wrap .hero-title .gift-word {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    display: block !important;
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-weight: 900 !important;
+  }
+
+  #emg-wrap .hero-subtitle {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: clamp(15px, 2.5vw, 20px) !important;
+    font-weight: 300 !important;
+    color: rgba(255,255,255,0.55) !important;
+    max-width: 560px !important;
+    margin: 24px auto 0 !important;
+    line-height: 1.6 !important;
+    animation: emg-fadeSlideDown 0.8s 0.35s ease both !important;
+  }
+  #emg-wrap .hero-subtitle strong {
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+  }
+
+  #emg-wrap .travel-tags {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    margin-top: 32px !important;
+    animation: emg-fadeSlideDown 0.8s 0.45s ease both !important;
+  }
+  #emg-wrap .travel-tag {
+    background: rgba(255,255,255,0.07) !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    border-radius: 100px !important;
+    padding: 7px 16px !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.7) !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    text-decoration: none !important;
+  }
+  #emg-wrap .travel-tag::before {
+    content: '' !important;
+    display: inline-block !important;
+    width: 6px !important; height: 6px !important;
+    border-radius: 50% !important;
+    background: #00c9b1 !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* ── COUNTDOWN ── */
+  #emg-wrap .countdown-wrap {
+    margin-top: 50px !important;
+    animation: emg-fadeSlideDown 0.8s 0.55s ease both !important;
+  }
+  #emg-wrap .countdown-label {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 11px !important;
+    letter-spacing: 0.2em !important;
+    text-transform: uppercase !important;
+    color: rgba(255,255,255,0.55) !important;
+    margin-bottom: 14px !important;
+    font-weight: 400 !important;
+  }
+  #emg-wrap .countdown {
+    display: flex !important;
+    gap: 16px !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+  }
+  #emg-wrap .countdown-unit {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 6px !important;
+  }
+  #emg-wrap .countdown-num {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(28px, 5vw, 52px) !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    background: rgba(255,255,255,0.06) !important;
+    padding: 12px 18px !important;
+    border-radius: 12px !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    min-width: 80px !important;
+    text-align: center !important;
+    line-height: 1 !important;
+    display: block !important;
+  }
+  #emg-wrap .countdown-lbl {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 10px !important;
+    letter-spacing: 0.15em !important;
+    text-transform: uppercase !important;
+    color: rgba(255,255,255,0.55) !important;
+    font-weight: 400 !important;
+  }
+  #emg-wrap .countdown-sep {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: 36px !important;
+    color: rgba(255,255,255,0.2) !important;
+    margin-top: 10px !important;
+    font-weight: 400 !important;
+  }
+
+  /* ── CTA ── */
+  #emg-wrap .cta-wrap {
+    margin-top: 48px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 16px !important;
+    animation: emg-fadeSlideDown 0.8s 0.65s ease both !important;
+  }
+  #emg-wrap .cta-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: linear-gradient(135deg, #f5c518 0%, #ff6b4a 100%) !important;
+    color: #1a0a00 !important;
+    -webkit-text-fill-color: #1a0a00 !important;
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    padding: 18px 40px !important;
+    border-radius: 100px !important;
+    transition: transform 0.2s ease, box-shadow 0.3s ease !important;
+    animation: emg-ctaPulse 3s ease 1.5s infinite !important;
+    border: none !important;
+    cursor: pointer !important;
+    line-height: 1.2 !important;
+  }
+  @keyframes emg-ctaPulse {
+    0%, 100% { box-shadow: 0 8px 30px rgba(245,197,24,0.25); }
+    50% { box-shadow: 0 8px 50px rgba(245,197,24,0.5), 0 0 0 10px rgba(245,197,24,0.08); }
+  }
+  #emg-wrap .cta-btn:hover {
+    transform: translateY(-3px) scale(1.03) !important;
+    box-shadow: 0 12px 50px rgba(245,197,24,0.45) !important;
+    color: #1a0a00 !important;
+    -webkit-text-fill-color: #1a0a00 !important;
+    text-decoration: none !important;
+  }
+  #emg-wrap .cta-note {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 13px !important;
+    color: rgba(255,255,255,0.55) !important;
+    font-weight: 400 !important;
+  }
+  #emg-wrap .cta-note a {
+    color: #00c9b1 !important;
+    text-decoration: none !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 13px !important;
+  }
+
+  /* ── MARQUEE ── */
+  #emg-wrap .marquee-wrap {
+    overflow: hidden !important;
+    border-top: 1px solid rgba(255,255,255,0.07) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.07) !important;
+    background: rgba(255,255,255,0.02) !important;
+    padding: 14px 0 !important;
+    white-space: nowrap !important;
+  }
+  #emg-wrap .marquee-track {
+    display: inline-flex !important;
+    animation: emg-marquee 22s linear infinite !important;
+  }
+  #emg-wrap .marquee-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    margin: 0 36px !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 13px !important;
+    color: rgba(255,255,255,0.4) !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.06em !important;
+  }
+  #emg-wrap .marquee-dot { color: #f5c518 !important; font-size: 16px !important; }
+  @keyframes emg-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* ── SECTION ── */
+  #emg-wrap .section {
+    position: relative !important;
+    z-index: 1 !important;
+    padding: 80px 24px !important;
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+  }
+  #emg-wrap .section-label {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.25em !important;
+    text-transform: uppercase !important;
+    color: #00c9b1 !important;
+    margin-bottom: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+  #emg-wrap .section-label::before {
+    content: '' !important;
+    display: block !important;
+    width: 24px !important; height: 1px !important;
+    background: #00c9b1 !important;
+    flex-shrink: 0 !important;
+  }
+  #emg-wrap .section-title {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(28px, 5vw, 48px) !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    margin-bottom: 48px !important;
+    color: #ffffff !important;
+  }
+
+  /* ── STEP CARDS ── */
+  #emg-wrap .steps-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+    gap: 20px !important;
+  }
+  #emg-wrap .step-card {
+    background: rgba(255,255,255,0.04) !important;
+    border: 1px solid rgba(255,255,255,0.09) !important;
+    border-radius: 20px !important;
+    padding: 32px 28px !important;
+    position: relative !important;
+    overflow: hidden !important;
+    transition: transform 0.25s ease, border-color 0.25s ease !important;
+  }
+  #emg-wrap .step-card:hover { transform: translateY(-6px) !important; border-color: rgba(0,201,177,0.4) !important; }
+  #emg-wrap .step-card::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important; left: 0 !important; right: 0 !important;
+    height: 2px !important;
+    background: linear-gradient(90deg, #00c9b1, #f5c518) !important;
+    opacity: 0 !important;
+    transition: opacity 0.25s !important;
+  }
+  #emg-wrap .step-card:hover::before { opacity: 1 !important; }
+  #emg-wrap .step-num {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    color: #00c9b1 !important;
+    letter-spacing: 0.15em !important;
+    margin-bottom: 16px !important;
+  }
+  #emg-wrap .step-icon {
+    width: 48px !important; height: 48px !important;
+    border-radius: 12px !important;
+    margin-bottom: 16px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 18px !important;
+  }
+  #emg-wrap .step-icon-1 { background: linear-gradient(135deg, #00c9b1, #0097a7) !important; color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
+  #emg-wrap .step-icon-1::after { content: '01' !important; font-family: 'Unbounded', Arial Black, sans-serif !important; font-size: 18px !important; color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
+  #emg-wrap .step-icon-2 { background: linear-gradient(135deg, #f5c518, #e6a800) !important; color: #1a0a00 !important; -webkit-text-fill-color: #1a0a00 !important; }
+  #emg-wrap .step-icon-2::after { content: '02' !important; font-family: 'Unbounded', Arial Black, sans-serif !important; font-size: 18px !important; color: #1a0a00 !important; -webkit-text-fill-color: #1a0a00 !important; }
+  #emg-wrap .step-icon-3 { background: linear-gradient(135deg, #ff6b4a, #e84393) !important; color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
+  #emg-wrap .step-icon-3::after { content: '03' !important; font-family: 'Unbounded', Arial Black, sans-serif !important; font-size: 18px !important; color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
+  #emg-wrap .step-icon-4 { background: linear-gradient(135deg, #f5c518, #ff6b4a) !important; color: #1a0a00 !important; -webkit-text-fill-color: #1a0a00 !important; }
+  #emg-wrap .step-icon-4::after { content: '+1' !important; font-family: 'Unbounded', Arial Black, sans-serif !important; font-size: 18px !important; color: #1a0a00 !important; -webkit-text-fill-color: #1a0a00 !important; }
+  #emg-wrap .step-title {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    margin-bottom: 10px !important;
+    line-height: 1.3 !important;
+    color: #ffffff !important;
+  }
+  #emg-wrap .step-desc {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.55) !important;
+    line-height: 1.65 !important;
+  }
+  #emg-wrap .step-desc a {
+    color: #00c9b1 !important;
+    text-decoration: none !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 14px !important;
+  }
+  #emg-wrap .step-bonus {
+    background: linear-gradient(135deg, rgba(245,197,24,0.12), rgba(255,107,74,0.12)) !important;
+    border: 1px solid rgba(245,197,24,0.3) !important;
+  }
+  #emg-wrap .bonus-badge {
+    display: inline-block !important;
+    background: #f5c518 !important;
+    color: #1a0a00 !important;
+    -webkit-text-fill-color: #1a0a00 !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    padding: 3px 10px !important;
+    border-radius: 100px !important;
+    margin-bottom: 12px !important;
+  }
+
+  /* ── PRIZE ── */
+  #emg-wrap .prize-bg {
+    background: linear-gradient(160deg, #0d1f5c 0%, #071230 100%) !important;
+    padding: 0 !important;
+  }
+  #emg-wrap .prize-inner {
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+    padding: 80px 24px !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 60px !important;
+    align-items: center !important;
+  }
+  #emg-wrap .prize-card-3d {
+    background: linear-gradient(135deg, #1a3a7a 0%, #0d2468 100%) !important;
+    border-radius: 24px !important;
+    padding: 40px !important;
+    border: 1px solid rgba(245,197,24,0.2) !important;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.06), 0 40px 80px rgba(0,0,0,0.5), 0 0 60px rgba(245,197,24,0.08) !important;
+    transform: perspective(800px) rotateY(-8deg) rotateX(3deg) !important;
+    transition: transform 0.4s ease !important;
+  }
+  #emg-wrap .prize-card-3d:hover { transform: perspective(800px) rotateY(0deg) rotateX(0deg) !important; }
+  #emg-wrap .expedia-logo-text {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: 28px !important;
+    font-weight: 900 !important;
+    color: #f5c518 !important;
+    -webkit-text-fill-color: #f5c518 !important;
+    letter-spacing: -0.02em !important;
+    margin-bottom: 8px !important;
+  }
+  #emg-wrap .expedia-sub {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 12px !important;
+    color: rgba(255,255,255,0.55) !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    margin-bottom: 36px !important;
+    font-weight: 400 !important;
+  }
+  #emg-wrap .prize-amount-big {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(56px, 8vw, 80px) !important;
+    font-weight: 900 !important;
+    background: linear-gradient(135deg, #f5c518 0%, #ffd95a 60%, #fff 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    line-height: 0.9 !important;
+    margin-bottom: 12px !important;
+    display: block !important;
+  }
+  #emg-wrap .prize-card-label {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 13px !important;
+    color: rgba(255,255,255,0.5) !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    font-weight: 400 !important;
+  }
+  #emg-wrap .prize-chip { display: flex !important; gap: 8px !important; margin-top: 30px !important; flex-wrap: wrap !important; }
+  #emg-wrap .prize-chip span {
+    background: rgba(255,255,255,0.08) !important;
+    border-radius: 100px !important;
+    padding: 6px 14px !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 12px !important;
+    color: rgba(255,255,255,0.65) !important;
+    font-weight: 400 !important;
+  }
+  #emg-wrap .prize-content .section-label { justify-content: flex-start !important; }
+  #emg-wrap .prize-content .section-title { margin-bottom: 20px !important; }
+  #emg-wrap .prize-content p {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 16px !important;
+    color: rgba(255,255,255,0.55) !important;
+    line-height: 1.7 !important;
+    margin-bottom: 20px !important;
+    font-weight: 400 !important;
+  }
+  #emg-wrap .prize-content p strong {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-weight: 600 !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+  }
+  #emg-wrap .prize-highlights { display: flex !important; flex-direction: column !important; gap: 12px !important; margin-top: 28px !important; }
+  #emg-wrap .prize-hl {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.85) !important;
+  }
+  #emg-wrap .hl-dot {
+    width: 28px !important; height: 28px !important;
+    background: linear-gradient(135deg, #00c9b1, #05103a) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 12px !important;
+    flex-shrink: 0 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+  }
+
+  /* ── ABOUT ── */
+  #emg-wrap .about-section {
+    background: rgba(0,201,177,0.04) !important;
+    border-top: 1px solid rgba(0,201,177,0.1) !important;
+    border-bottom: 1px solid rgba(0,201,177,0.1) !important;
+  }
+  #emg-wrap .about-inner {
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+    padding: 80px 24px !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 60px !important;
+    align-items: center !important;
+  }
+  #emg-wrap .about-content p {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.55) !important;
+    line-height: 1.75 !important;
+    margin-bottom: 20px !important;
+  }
+  #emg-wrap .about-content p strong {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-weight: 600 !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+  }
+  #emg-wrap .dark-web-card {
+    background: linear-gradient(135deg, rgba(255,107,74,0.1), rgba(232,67,147,0.1)) !important;
+    border: 1px solid rgba(255,107,74,0.25) !important;
+    border-radius: 20px !important;
+    padding: 28px !important;
+    margin-top: 24px !important;
+  }
+  #emg-wrap .dark-web-card .dw-title {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    margin-bottom: 10px !important;
+    color: #ff6b4a !important;
+    -webkit-text-fill-color: #ff6b4a !important;
+  }
+  #emg-wrap .dark-web-card p {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.55) !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+  }
+  #emg-wrap .dark-web-card p strong {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-weight: 600 !important;
+  }
+  #emg-wrap .learn-more-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-top: 28px !important;
+    background: transparent !important;
+    border: 1px solid rgba(0,201,177,0.5) !important;
+    color: #00c9b1 !important;
+    -webkit-text-fill-color: #00c9b1 !important;
+    padding: 13px 28px !important;
+    border-radius: 100px !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    transition: all 0.2s !important;
+  }
+  #emg-wrap .learn-more-btn:hover {
+    background: #00c9b1 !important;
+    color: #05103a !important;
+    -webkit-text-fill-color: #05103a !important;
+    border-color: #00c9b1 !important;
+    text-decoration: none !important;
+  }
+
+  #emg-wrap .about-stats { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 16px !important; }
+  #emg-wrap .stat-card {
+    background: rgba(255,255,255,0.04) !important;
+    border: 1px solid rgba(255,255,255,0.08) !important;
+    border-radius: 16px !important;
+    padding: 28px 20px !important;
+    text-align: center !important;
+  }
+  #emg-wrap .stat-num {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(24px, 4vw, 38px) !important;
+    font-weight: 900 !important;
+    background: linear-gradient(135deg, #00c9b1, #f5c518) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    display: block !important;
+    margin-bottom: 6px !important;
+    line-height: 1.2 !important;
+  }
+  #emg-wrap .stat-lbl {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.55) !important;
+    line-height: 1.4 !important;
+  }
+
+  /* ── BOTTOM CTA ── */
+  #emg-wrap .bottom-cta {
+    text-align: center !important;
+    padding: 80px 24px !important;
+    max-width: 700px !important;
+    margin: 0 auto !important;
+  }
+  #emg-wrap .bottom-cta h2 {
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-size: clamp(28px, 5vw, 52px) !important;
+    font-weight: 900 !important;
+    line-height: 1.1 !important;
+    margin-bottom: 20px !important;
+    color: #ffffff !important;
+  }
+  #emg-wrap .bottom-cta h2 span {
+    background: linear-gradient(135deg, #f5c518, #ff6b4a) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    font-family: 'Unbounded', Arial Black, sans-serif !important;
+    font-weight: 900 !important;
+  }
+  #emg-wrap .bottom-cta p {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.55) !important;
+    margin-bottom: 36px !important;
+    line-height: 1.6 !important;
+  }
+  #emg-wrap .bottom-cta p strong {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-weight: 600 !important;
+  }
+
+  /* ── LEGAL ── */
+  #emg-wrap .legal-section {
+    background: rgba(0,0,0,0.3) !important;
+    border-top: 1px solid rgba(255,255,255,0.07) !important;
+    padding: 48px 24px !important;
+  }
+  #emg-wrap .legal-inner { max-width: 860px !important; margin: 0 auto !important; }
+  #emg-wrap .legal-title {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.2em !important;
+    text-transform: uppercase !important;
+    color: rgba(255,255,255,0.3) !important;
+    margin-bottom: 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+  #emg-wrap .legal-toggle {
+    background: rgba(255,255,255,0.07) !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    color: rgba(255,255,255,0.5) !important;
+    -webkit-text-fill-color: rgba(255,255,255,0.5) !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.1em !important;
+    cursor: pointer !important;
+    padding: 4px 12px !important;
+    border-radius: 100px !important;
+    transition: all 0.2s !important;
+  }
+  #emg-wrap .legal-toggle:hover {
+    background: rgba(255,255,255,0.12) !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+  #emg-wrap #legal-text {
+    display: none !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 10.5px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.3) !important;
+    line-height: 1.75 !important;
+    max-width: 860px !important;
+  }
+  #emg-wrap #legal-text.open { display: block !important; }
+  #emg-wrap #legal-text h4 {
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 10.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    margin: 18px 0 6px !important;
+    color: rgba(255,255,255,0.4) !important;
+  }
+  #emg-wrap #legal-text p { margin-bottom: 8px !important; }
+
+  /* ── FOOTER ── */
+  #emg-wrap .emg-footer {
+    text-align: center !important;
+    padding: 24px !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    color: rgba(255,255,255,0.2) !important;
+    border-top: 1px solid rgba(255,255,255,0.05) !important;
+  }
+  #emg-wrap .emg-footer a {
+    color: rgba(255,255,255,0.3) !important;
+    -webkit-text-fill-color: rgba(255,255,255,0.3) !important;
+    text-decoration: none !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    font-size: 12px !important;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes emg-fadeSlideDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+
+  #emg-wrap .reveal { opacity: 0 !important; transform: translateY(30px) !important; transition: opacity 0.7s ease, transform 0.7s ease !important; }
+  #emg-wrap .reveal.visible { opacity: 1 !important; transform: translateY(0) !important; }
+  #emg-wrap .reveal-delay-1 { transition-delay: 0.1s !important; }
+  #emg-wrap .reveal-delay-2 { transition-delay: 0.2s !important; }
+  #emg-wrap .reveal-delay-3 { transition-delay: 0.3s !important; }
+  #emg-wrap .reveal-delay-4 { transition-delay: 0.4s !important; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 720px) {
+    #emg-wrap .prize-inner { grid-template-columns: 1fr !important; gap: 40px !important; }
+    #emg-wrap .about-inner { grid-template-columns: 1fr !important; }
+  }
+</style>
+</head>
+<body>
+<div id="emg-wrap">
+
+  <!-- Deadline bar -->
+  <div class="deadline-bar">
+    Giveaway Ends May 15, 2026 &nbsp;&mdash;&nbsp; Enter Now Before It&rsquo;s Too Late!
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="badge"><span class="badge-dot"></span>LinkedIn Giveaway &mdash; Spring 2026</div>
+    <p class="hero-eyebrow">eMazzanti Technologies Presents</p>
+    <h1 class="hero-title">
+      <span class="amount">$2,000</span>
+      <span class="gift-word">Expedia</span>
+      <span class="gift-word">Gift Card</span>
+    </h1>
+    <p class="hero-subtitle">
+      Spring is here and we&rsquo;re celebrating our growing LinkedIn community by giving one lucky winner<br>
+      <strong>the trip they deserve.</strong><br>
+      Flights &middot; Hotels &middot; Cars &middot; Experiences &mdash; your adventure, your way.
+    </p>
+    <div class="travel-tags">
+      <span class="travel-tag">Flights</span>
+      <span class="travel-tag">Hotels</span>
+      <span class="travel-tag">Car Rentals</span>
+      <span class="travel-tag">Experiences</span>
+      <span class="travel-tag">Worldwide</span>
+    </div>
+    <div class="countdown-wrap">
+      <p class="countdown-label">Countdown to Entry Deadline</p>
+      <div class="countdown">
+        <div class="countdown-unit"><div class="countdown-num" id="cd-days">--</div><div class="countdown-lbl">Days</div></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><div class="countdown-num" id="cd-hours">--</div><div class="countdown-lbl">Hours</div></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><div class="countdown-num" id="cd-mins">--</div><div class="countdown-lbl">Mins</div></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><div class="countdown-num" id="cd-secs">--</div><div class="countdown-lbl">Secs</div></div>
+      </div>
+    </div>
+    <div class="cta-wrap">
+      <a href="#LINK-TO-COME" class="cta-btn">Enter the Giveaway Now &rarr;</a>
+      <p class="cta-note">No purchase necessary. Open to US residents 18+. <a href="#legal">See official rules.</a></p>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> $2,000 Expedia Gift Card</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Follow on LinkedIn</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Comment Your Tech Challenge</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Tag a Colleague</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Bonus: Repost to Win!</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Drawing May 15, 2026</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> One Lucky Winner</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> $2,000 Expedia Gift Card</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Follow on LinkedIn</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Comment Your Tech Challenge</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Tag a Colleague</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Bonus: Repost to Win!</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> Drawing May 15, 2026</span>
+      <span class="marquee-item"><span class="marquee-dot">&#9670;</span> One Lucky Winner</span>
+    </div>
+  </div>
+
+  <!-- HOW TO ENTER -->
+  <section style="position:relative;z-index:1;">
+    <div class="section">
+      <p class="section-label reveal">How to Enter</p>
+      <h2 class="section-title reveal">Three Steps to Your<br><span style="color:#00c9b1 !important;">Dream Vacation</span></h2>
+      <div class="steps-grid">
+        <div class="step-card reveal reveal-delay-1">
+          <div class="step-num">STEP 01</div>
+          <span class="step-icon step-icon-1"></span>
+          <div class="step-title">Follow Us on LinkedIn</div>
+          <p class="step-desc">Follow eMazzanti Technologies on LinkedIn at <a href="https://linkedin.com/company/emazzanti-technologies">linkedin.com/company/emazzanti-technologies</a> to be eligible.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-2">
+          <div class="step-num">STEP 02</div>
+          <span class="step-icon step-icon-2"></span>
+          <div class="step-title">Comment Your Biggest Tech Challenge</div>
+          <p class="step-desc">Drop a comment on the official giveaway post sharing your biggest tech challenge for 2026. Let&rsquo;s solve it together!</p>
+        </div>
+        <div class="step-card reveal reveal-delay-3">
+          <div class="step-num">STEP 03</div>
+          <span class="step-icon step-icon-3"></span>
+          <div class="step-title">Tag a Colleague or Business</div>
+          <p class="step-desc">Tag at least one colleague or business in the comments who could use an IT boost. The more the merrier!</p>
+        </div>
+        <div class="step-card step-bonus reveal reveal-delay-4">
+          <div class="bonus-badge">+ Bonus Entry</div>
+          <span class="step-icon step-icon-4"></span>
+          <div class="step-title">Repost for an Extra Chance!</div>
+          <p class="step-desc">Repost the giveaway post on LinkedIn and tag eMazzanti Technologies for one additional entry. Double your luck &mdash; limit one bonus entry per person.</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;" class="reveal">
+        <a href="#LINK-TO-COME" class="cta-btn" style="font-size:13px !important;padding:16px 36px !important;">Enter the Giveaway on LinkedIn &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIZE -->
+  <div class="prize-bg">
+    <div class="prize-inner">
+      <div class="prize-visual reveal">
+        <div class="prize-card-3d">
+          <div class="expedia-logo-text">EXPEDIA</div>
+          <div class="expedia-sub">Gift Card</div>
+          <div class="prize-amount-big">$2,000</div>
+          <div class="prize-card-label">Approximate Retail Value</div>
+          <div class="prize-chip">
+            <span>Flights</span><span>Hotels</span><span>Car Rentals</span><span>Experiences</span>
+          </div>
+        </div>
+      </div>
+      <div class="prize-content reveal reveal-delay-2">
+        <p class="section-label">The Prize</p>
+        <h2 class="section-title">Your Next<br><span style="color:#f5c518 !important;-webkit-text-fill-color:#f5c518 !important;">Adventure Awaits</span></h2>
+        <p>One lucky winner will receive a <strong>$2,000 Expedia Gift Card</strong> &mdash; valid for flights, hotel stays, car rentals, and incredible experiences available on Expedia.com.</p>
+        <p>The world is your oyster. Beach escape? European city break? National park road trip? You decide.</p>
+        <div class="prize-highlights">
+          <div class="prize-hl"><div class="hl-dot">&#9654;</div> Flights to anywhere Expedia flies</div>
+          <div class="prize-hl"><div class="hl-dot">&#9654;</div> Hotels from budget to luxury</div>
+          <div class="prize-hl"><div class="hl-dot">&#9654;</div> Car rentals for the open road</div>
+          <div class="prize-hl"><div class="hl-dot">&#9654;</div> Tours and travel experiences</div>
+          <div class="prize-hl"><div class="hl-dot">&#9654;</div> Winner drawn on or after May 15, 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="about-section">
+    <div class="about-inner">
+      <div class="about-content reveal">
+        <p class="section-label">About the Sponsor</p>
+        <h2 class="section-title" style="margin-bottom:20px !important;">Your Trusted<br><span style="color:#00c9b1 !important;-webkit-text-fill-color:#00c9b1 !important;">IT Partner</span></h2>
+        <p>eMazzanti Technologies is a nationally recognized IT services firm helping businesses stay <strong>secure, efficient, and ahead of the curve</strong> &mdash; from cybersecurity and cloud migrations to IT managed services and beyond.</p>
+        <p>Companies of all sizes trust eMazzanti to tackle their toughest technology challenges, so they can focus on what they do best: growing their business.</p>
+        <div class="dark-web-card">
+          <div class="dw-title">Free Dark Web Scan &mdash; Exclusive Bonus</div>
+          <p>When you accept our LinkedIn connection request, you'll unlock an exclusive offer for a <strong>FREE Dark Web Scan</strong> &mdash; because great business starts with knowing your data is safe.</p>
+        </div>
+        <a href="https://www.emazzanti.net/" target="_blank" class="learn-more-btn">Learn More About eMazzanti &rarr;</a>
+      </div>
+      <div class="about-stats reveal reveal-delay-2">
+        <div class="stat-card">
+          <span class="stat-num">20+</span>
+          <div class="stat-lbl">Years serving businesses nationwide</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" style="font-size:20px !important;">Security</span>
+          <div class="stat-lbl">Cybersecurity &amp; cloud expertise</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">24/7</span>
+          <div class="stat-lbl">Managed IT support for your team</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" style="font-size:18px !important;">Award<br>Winning</span>
+          <div class="stat-lbl">Nationally recognized IT partner</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM CTA -->
+  <div class="bottom-cta reveal">
+    <h2>Ready to Win Your<br><span>Dream Trip?</span></h2>
+    <p>Enter by <strong>May 15, 2026</strong> for your chance at a $2,000 Expedia Gift Card. Takes less than two minutes &mdash; and could take you anywhere.</p>
+    <a href="#LINK-TO-COME" class="cta-btn" style="font-size:15px !important;padding:20px 52px !important;">Enter Now on LinkedIn &rarr;</a>
+    <p style="margin-top:18px !important;font-size:13px !important;color:rgba(255,255,255,0.3) !important;">No purchase necessary. Open to U.S. residents 18+.</p>
+  </div>
+
+  <!-- LEGAL -->
+  <div class="legal-section" id="legal">
+    <div class="legal-inner">
+      <div class="legal-title">
+        Official Rules &amp; Eligibility
+        <button class="legal-toggle" onclick="toggleLegal()" id="legal-btn">Show Rules v</button>
+      </div>
+      <div id="legal-text">
+        <h4>2. Eligibility</h4>
+        <p>This giveaway is open to legal residents of the United States who are 18 years of age or older at the time of entry. Employees, contractors, and immediate family members of eMazzanti Technologies and its affiliates are not eligible to participate. Void where prohibited by law.</p>
+        <h4>3. Giveaway Period</h4>
+        <p>The giveaway begins on April 1, 2026 and ends on May 15, 2026. eMazzanti Technologies reserves the right to extend or end the giveaway early at its sole discretion.</p>
+        <h4>4. How to Enter</h4>
+        <p>To enter, participants must complete ALL of the following during the giveaway period: (1) Follow the eMazzanti Technologies page on LinkedIn (linkedin.com/company/emazzanti-technologies); (2) Comment on the official giveaway post with your biggest tech challenge for 2026; (3) Tag at least one colleague or business in the comments of the official giveaway post. Bonus Entry: Repost the official giveaway post on LinkedIn and tag eMazzanti Technologies for one additional entry. Limit one bonus entry per person. Limit: One entry per person, per LinkedIn account. Multiple accounts or entries by the same person will be disqualified.</p>
+        <h4>5. Prize</h4>
+        <p>One (1) winner will receive a $2,000 Expedia Gift Card. The gift card may be used toward flights, hotels, car rentals, and other travel experiences available on Expedia.com. No cash equivalent or prize substitution is permitted except at the sole discretion of eMazzanti Technologies. The prize is non-transferable. Approximate Retail Value (ARV): $2,000 USD.</p>
+        <h4>6. Winner Selection</h4>
+        <p>One (1) winner will be selected at random from all eligible entries after the giveaway period ends. The drawing will take place within five (5) business days of the giveaway closing. The odds of winning depend on the total number of eligible entries received.</p>
+        <h4>7. Winner Notification</h4>
+        <p>The winner will be notified via LinkedIn direct message within five (5) business days of the drawing. The winner must respond within 72 hours of notification to claim their prize. Failure to respond within 72 hours will result in forfeiture of the prize and an alternate winner may be selected.</p>
+        <h4>8. Prize Fulfillment</h4>
+        <p>The prize will be delivered electronically to the winner's verified email address within 10 business days of confirmation. eMazzanti Technologies is not responsible for lost, stolen, or misdirected prize notifications.</p>
+        <h4>9. Taxes</h4>
+        <p>The winner is solely responsible for all applicable federal, state, and local taxes associated with the prize. A Form 1099 may be issued if required by law.</p>
+        <h4>10. General Conditions</h4>
+        <p>eMazzanti Technologies reserves the right to disqualify any entrant who uses multiple LinkedIn accounts to enter, posts spam or offensive content, or attempts to manipulate the giveaway. eMazzanti Technologies reserves the right to cancel, suspend, or modify the giveaway at any time for any reason.</p>
+        <h4>11. Release and Limitations of Liability</h4>
+        <p>By entering, participants agree to release and hold harmless eMazzanti Technologies, its officers, directors, employees, and agents from any and all liability for any claims, damages, or losses arising out of participation in the giveaway or the acceptance, use, or misuse of any prize.</p>
+        <h4>12. Privacy</h4>
+        <p>Information collected from entrants will be used solely for the purpose of administering this giveaway and will not be sold or shared with third parties except as required by law. By entering, participants acknowledge that LinkedIn is not affiliated with or responsible for this giveaway in any way.</p>
+        <p style="margin-top:16px !important;">No purchase necessary to enter or win. A purchase will not improve your chances of winning. This giveaway is sponsored by eMazzanti Technologies, located in the United States.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="emg-footer">
+    &copy; 2026 <a href="https://www.emazzanti.net/" target="_blank">eMazzanti Technologies</a>. All rights reserved. &nbsp;|&nbsp;
+    Sponsored giveaway. LinkedIn is not affiliated with or responsible for this promotion.
+  </div>
+
+</div><!-- /#emg-wrap -->
+
+<script>
+  // Countdown
+  function updateCountdown() {
+    var deadline = new Date('2026-05-15T23:59:59');
+    var diff = deadline - new Date();
+    if (diff <= 0) {
+      ['cd-days','cd-hours','cd-mins','cd-secs'].forEach(function(id){ document.getElementById(id).textContent='00'; });
+      return;
+    }
+    document.getElementById('cd-days').textContent  = String(Math.floor(diff/86400000)).padStart(2,'0');
+    document.getElementById('cd-hours').textContent = String(Math.floor((diff%86400000)/3600000)).padStart(2,'0');
+    document.getElementById('cd-mins').textContent  = String(Math.floor((diff%3600000)/60000)).padStart(2,'0');
+    document.getElementById('cd-secs').textContent  = String(Math.floor((diff%60000)/1000)).padStart(2,'0');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  // Scroll Reveals
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('#emg-wrap .reveal').forEach(function(el){ observer.observe(el); });
+
+  // Legal Toggle
+  function toggleLegal() {
+    var el = document.getElementById('legal-text');
+    var btn = document.getElementById('legal-btn');
+    el.classList.toggle('open');
+    btn.textContent = el.classList.contains('open') ? 'Hide Rules ^' : 'Show Rules v';
+  }
+</script>
+</body>
+</html>
